@@ -1,0 +1,1 @@
+Second smallest number is 3

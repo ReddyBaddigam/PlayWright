@@ -1,0 +1,1 @@
+Average of all numbers is 4.6

@@ -1,0 +1,1 @@
+Maximum is 10 and Minimum is 1

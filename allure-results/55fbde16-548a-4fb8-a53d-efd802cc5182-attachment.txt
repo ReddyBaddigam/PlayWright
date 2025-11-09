@@ -1,0 +1,1 @@
+Pairs with sum 10 are [[3,7]]

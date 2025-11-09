@@ -1,0 +1,1 @@
+First repeating character is s

@@ -1,7 +1,8 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
 
-export default defineConfig({
+
+  export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
@@ -17,8 +18,9 @@ export default defineConfig({
   // ✅ Add a comma ↑ here to separate sections
   use: {
     trace: 'on-first-retry',
-    screenshot: 'on',
-    video: 'on',
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
+    retries: 1,
   },
 
   projects: [
