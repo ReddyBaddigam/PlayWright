@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6075","Test3","chromium","Tue Sep 23 13:59:39 IST 2025","passed","Tue Sep 23 13:59:45 IST 2025","","Reports.spec.js","",""
+"","2456","has title","chromium","Tue Sep 23 13:49:20 IST 2025","passed","Tue Sep 23 13:49:23 IST 2025","","example.spec.js","",""
+"","3785","get started link","chromium","Tue Sep 23 13:49:20 IST 2025","passed","Tue Sep 23 13:49:24 IST 2025","","example.spec.js","",""
+"","10604","Blaze login","chromium","Tue Sep 23 13:49:20 IST 2025","failed","Tue Sep 23 13:49:31 IST 2025","","BlazeTest.spec.js","",""
+"","3107","Login to Saucedemo using external test data","chromium","Tue Sep 23 13:49:20 IST 2025","passed","Tue Sep 23 13:49:23 IST 2025","","Login.spec.js","",""
+"","4329","Test2","chromium","Tue Sep 23 13:59:39 IST 2025","passed","Tue Sep 23 13:59:43 IST 2025","","Reports.spec.js","",""
+"","3245","Test1","chromium","Tue Sep 23 13:59:39 IST 2025","passed","Tue Sep 23 13:59:42 IST 2025","","Reports.spec.js","",""

@@ -1,0 +1,82 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - text:             X 
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "PRODUCT STORE" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+        - img [ref=e5] [cursor=pointer]
+        - text: PRODUCT STORE
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home (current)" [ref=e9] [cursor=pointer]:
+            - /url: index.html
+            - text: Home
+            - generic [ref=e10] [cursor=pointer]: (current)
+        - listitem [ref=e11]:
+          - link "Contact" [ref=e12] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e13]:
+          - link "About us" [ref=e14] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e15]:
+          - link "Cart" [ref=e16] [cursor=pointer]:
+            - /url: "#"
+        - listitem
+        - listitem [ref=e17]:
+          - link "Log out" [ref=e18] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e19]:
+          - link "Welcome bmreddy" [ref=e20] [cursor=pointer]:
+            - /url: "#"
+        - listitem
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - heading "Products" [level=2] [ref=e24]
+      - table [ref=e26]:
+        - rowgroup [ref=e27]:
+          - row "Pic Title Price x" [ref=e28]:
+            - cell "Pic" [ref=e29]
+            - cell "Title" [ref=e30]
+            - cell "Price" [ref=e31]
+            - cell "x" [ref=e32]
+        - rowgroup [ref=e33]:
+          - row "Nokia lumia 1520 820 Delete" [ref=e34]:
+            - cell [ref=e35]:
+              - img [ref=e36]
+            - cell "Nokia lumia 1520" [ref=e37]
+            - cell "820" [ref=e38]
+            - cell "Delete" [ref=e39]:
+              - link "Delete" [ref=e40] [cursor=pointer]:
+                - /url: "#"
+          - row "Nokia lumia 1520 820 Delete" [ref=e41]:
+            - cell [ref=e42]:
+              - img [ref=e43]
+            - cell "Nokia lumia 1520" [ref=e44]
+            - cell "820" [ref=e45]
+            - cell "Delete" [ref=e46]:
+              - link "Delete" [ref=e47] [cursor=pointer]:
+                - /url: "#"
+    - generic [ref=e48]:
+      - heading "Total" [level=2] [ref=e49]
+      - heading "1640" [level=3] [ref=e52]
+      - button "Place Order" [ref=e53]
+  - generic [ref=e55]:
+    - generic [ref=e58]:
+      - heading "About Us" [level=4] [ref=e59]:
+        - generic [ref=e60]: About Us
+      - paragraph [ref=e61]: We believe performance needs to be validated at every stage of the software development cycle and our open source compatible, massively scalable platform makes that a reality.
+    - generic [ref=e64]:
+      - heading "Get in Touch" [level=4] [ref=e65]:
+        - generic [ref=e66]: Get in Touch
+      - paragraph [ref=e67]: "Address: 2390 El Camino Real"
+      - paragraph [ref=e68]: "Phone: +440 123456"
+      - paragraph [ref=e69]: "Email: demo@blazemeter.com"
+    - heading "PRODUCT STORE" [level=4] [ref=e73]:
+      - img [ref=e74]
+      - text: PRODUCT STORE
+  - contentinfo [ref=e75]:
+    - paragraph [ref=e76]: Copyright © Product Store 2017
+```
